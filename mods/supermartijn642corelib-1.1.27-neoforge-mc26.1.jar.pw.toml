@@ -1,0 +1,12 @@
+name = "supermartijn642corelib-1.1.27-neoforge-mc26.1"
+filename = "supermartijn642corelib-1.1.27-neoforge-mc26.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rOUBggPv/versions/dJloE4xh/supermartijn642corelib-1.1.27-neoforge-mc26.1.jar"
+hash-format = "sha512"
+hash = "1a92ba075221ca12e2115835f0d8132d57bf39d27c2d5734fbfb651039338192bd5994950ab7d681191800e50c4202dba8764b35fa29770e12a31a38b63c22b0"
+
+[update.modrinth]
+mod-id = "rOUBggPv"
+version = "dJloE4xh"

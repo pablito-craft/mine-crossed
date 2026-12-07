@@ -1,0 +1,12 @@
+name = "26.1.2_neo-26.1.2-10.0.9"
+filename = "26.1.2_neo-26.1.2-10.0.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8VDCUS3b/versions/uD6u3fs1/26.1.2_neo-26.1.2-10.0.9.jar"
+hash-format = "sha512"
+hash = "b8da823b8d81df47414138160a3398281d1be9ba2d3673b16eef217cd43ebb283e901c788d794f3f560793c8b74ab6c60b6b08d5ec147dbff861f3f3872f134d"
+
+[update.modrinth]
+mod-id = "8VDCUS3b"
+version = "uD6u3fs1"

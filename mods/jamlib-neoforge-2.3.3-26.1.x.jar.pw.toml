@@ -1,0 +1,12 @@
+name = "jamlib-neoforge-2.3.3-26.1.x"
+filename = "jamlib-neoforge-2.3.3-26.1.x.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IYY9Siz8/versions/P1PsTONo/jamlib-neoforge-2.3.3-26.1.x.jar"
+hash-format = "sha512"
+hash = "e8df372faacd02af94b312aff08d75d0d91f6bf424b5d56cbd5afae1cf007eb686c58c8d5d22bbd92aba135fffd1b080af3aa762d6353666c3c07b5122992bf4"
+
+[update.modrinth]
+mod-id = "IYY9Siz8"
+version = "P1PsTONo"

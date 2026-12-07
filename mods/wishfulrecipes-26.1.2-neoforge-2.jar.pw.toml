@@ -1,0 +1,12 @@
+name = "wishfulrecipes-26.1.2-neoforge-2"
+filename = "wishfulrecipes-26.1.2-neoforge-2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qmHOufqN/versions/ldWXh6pV/wishfulrecipes-26.1.2-neoforge-2.jar"
+hash-format = "sha512"
+hash = "e7e935d366a44b28b9f82597ac6fcd66b2c89fbadea242804da33e3d7f8abd011f01c44c1c2ae295aa14a7eec3c41b87efa933fa985d63adaac1b4a69c1e4ec7"
+
+[update.modrinth]
+mod-id = "qmHOufqN"
+version = "ldWXh6pV"

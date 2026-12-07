@@ -1,0 +1,12 @@
+name = "notutorial-neoforge-1.0.1+26.1.1"
+filename = "notutorial-neoforge-1.0.1+26.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/pt255fFj/versions/appxX1Uk/notutorial-neoforge-1.0.1%2B26.1.1.jar"
+hash-format = "sha512"
+hash = "ccfd1811613f8650f4dfdc87a0f07d2cb821650776be290f5565846bbf5cf50b32daac5727678a7c99e70ef731b32fb97c831717220ad3801f950e03c8e64eb0"
+
+[update.modrinth]
+mod-id = "pt255fFj"
+version = "appxX1Uk"

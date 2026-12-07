@@ -1,0 +1,12 @@
+name = "DiagonalWindows-v26.1.0-mc26.1.x-NeoForge"
+filename = "DiagonalWindows-v26.1.0-mc26.1.x-NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oOi0CKes/versions/VbwbzTrn/DiagonalWindows-v26.1.0-mc26.1.x-NeoForge.jar"
+hash-format = "sha512"
+hash = "fb23290885957330b21df7aed8b6233c02098a22efa6cf13da8bb2864177c2f7202acc662c7d9477a0ffb043b49aa64190fb037f5a6b8a5d85e69e10de032060"
+
+[update.modrinth]
+mod-id = "oOi0CKes"
+version = "VbwbzTrn"

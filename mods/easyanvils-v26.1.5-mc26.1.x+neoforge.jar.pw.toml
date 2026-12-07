@@ -1,0 +1,12 @@
+name = "easyanvils-v26.1.5-mc26.1.x+neoforge"
+filename = "easyanvils-v26.1.5-mc26.1.x+neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OZBR5JT5/versions/OrZ7LOgZ/easyanvils-v26.1.5-mc26.1.x%2Bneoforge.jar"
+hash-format = "sha512"
+hash = "e9e27fc681620f32474cdec3f11c9474164bd184d2f1411fc3bdb56fb8c0186472ee4ac009f34915c0fd9799ada068ab785d436aeeb9ba0fab1a5b7ed460a372"
+
+[update.modrinth]
+mod-id = "OZBR5JT5"
+version = "OrZ7LOgZ"

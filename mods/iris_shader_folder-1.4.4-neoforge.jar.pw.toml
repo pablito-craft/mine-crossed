@@ -1,0 +1,12 @@
+name = "iris_shader_folder-1.4.4-neoforge"
+filename = "iris_shader_folder-1.4.4-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/yv6sGJzN/versions/HZvyDJLZ/iris_shader_folder-1.4.4-neoforge.jar"
+hash-format = "sha512"
+hash = "7bc144228de081e95286a353d0ccbc9efbb6713bc5d7a72b5da5cd28ce1ce3cf985918411c5d57cf3856081bfb39b81de1cc29a53d099bf42368f050344bab35"
+
+[update.modrinth]
+mod-id = "yv6sGJzN"
+version = "HZvyDJLZ"

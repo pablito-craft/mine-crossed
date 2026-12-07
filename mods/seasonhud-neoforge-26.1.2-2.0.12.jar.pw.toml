@@ -1,0 +1,12 @@
+name = "seasonhud-neoforge-26.1.2-2.0.12"
+filename = "seasonhud-neoforge-26.1.2-2.0.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VNjUn3NA/versions/UtJNbVWT/seasonhud-neoforge-26.1.2-2.0.12.jar"
+hash-format = "sha512"
+hash = "770c72958a6c3f8dd0e4717bd28e3ddaed8321bc4e22d7541a740c682df12e2ca9c95ffc516ea8c38545a713ae48492ed4b2ff190ea100a8f9696c6c35fe9635"
+
+[update.modrinth]
+mod-id = "VNjUn3NA"
+version = "UtJNbVWT"

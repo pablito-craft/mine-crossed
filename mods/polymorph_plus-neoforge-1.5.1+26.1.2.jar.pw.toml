@@ -1,0 +1,12 @@
+name = "polymorph_plus-neoforge-1.5.1+26.1.2"
+filename = "polymorph_plus-neoforge-1.5.1+26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3uT4J18I/versions/6FFBbkwf/polymorph_plus-neoforge-1.5.1%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "2fe81668a2680d8eb15dfbed54c12f2900d51f50fd4f6165ae2e72b1657f15e504409b90cddd65e3e89269e42fc9761d4841fccf0bdf203748bb6e4dc62228b0"
+
+[update.modrinth]
+mod-id = "3uT4J18I"
+version = "6FFBbkwf"

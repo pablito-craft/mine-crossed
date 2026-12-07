@@ -1,0 +1,12 @@
+name = "particular-26.1.2-NeoForge-1.6.2"
+filename = "particular-26.1.2-NeoForge-1.6.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/pYFUU6cq/versions/lqY19uS2/particular-26.1.2-NeoForge-1.6.2.jar"
+hash-format = "sha512"
+hash = "2190b742707df33b53b49ef9d1f6d4d8d08d58fe8325177032b9ae08c9d2be9a85c644e925627e6b067461cdd9fb7310b8a655d09ff524bf634c49ceb4ab40b9"
+
+[update.modrinth]
+mod-id = "pYFUU6cq"
+version = "lqY19uS2"

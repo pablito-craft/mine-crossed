@@ -1,0 +1,12 @@
+name = "launchpad-1.10.2+26.1.2-full"
+filename = "launchpad-1.10.2+26.1.2-full.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/voWgQoWV/versions/isqNNLhL/launchpad-1.10.2%2B26.1.2-full.jar"
+hash-format = "sha512"
+hash = "ea2d022d7371d36584cef9d2318383f8107d5477b5a376fc6561aee6af3f002feb3e46056accee079f1d40511adbe80fed3cf558ba1ae76ea5870416558e787f"
+
+[update.modrinth]
+mod-id = "voWgQoWV"
+version = "isqNNLhL"

@@ -1,0 +1,12 @@
+name = "fantasyfurniture-26.1.9"
+filename = "fantasyfurniture-26.1.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/A0nfCqYw/versions/XhujAH33/fantasyfurniture-26.1.9.jar"
+hash-format = "sha512"
+hash = "75bd628adaa10f4c3a4f0f4ebda790451b66a80908479d8df74d90f166f0a59922465b02c2a7f3390ac303741b9cb9cdae530b862694357e4eb0068fac533401"
+
+[update.modrinth]
+mod-id = "A0nfCqYw"
+version = "XhujAH33"

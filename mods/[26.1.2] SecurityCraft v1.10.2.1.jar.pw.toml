@@ -1,0 +1,12 @@
+name = "[26.1.2] SecurityCraft v1.10.2.1"
+filename = "[26.1.2] SecurityCraft v1.10.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/v8jzRtAt/versions/QCOvaaCR/%5B26.1.2%5D%20SecurityCraft%20v1.10.2.1.jar"
+hash-format = "sha512"
+hash = "f3e2f1d52f092b46b0254cde94b38599eb34a3c94c645f5f91b551160001a6ab4d963aa4383f0371aee7c7a02bb01f84c83812b39da94ff753fff2a54da8eff4"
+
+[update.modrinth]
+mod-id = "v8jzRtAt"
+version = "QCOvaaCR"

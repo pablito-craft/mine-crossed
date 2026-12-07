@@ -1,0 +1,12 @@
+name = "EasyMagic-v26.1.0-mc26.1.x-NeoForge"
+filename = "EasyMagic-v26.1.0-mc26.1.x-NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9hx3AbJM/versions/1tUK8U3Z/EasyMagic-v26.1.0-mc26.1.x-NeoForge.jar"
+hash-format = "sha512"
+hash = "b1ae8084876f631ea79690aa0f52a5d71c076926f71dbbea79ee73abfba02cabe788ff573f2325d18d56ae1d57e41fde67df56fb1cf6aaa07170678c7f4a2fb4"
+
+[update.modrinth]
+mod-id = "9hx3AbJM"
+version = "1tUK8U3Z"

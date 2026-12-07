@@ -1,0 +1,12 @@
+name = "amendments-26.1.2-3.1.1-neoforge"
+filename = "amendments-26.1.2-3.1.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6iTJugQR/versions/Mgegjoj6/amendments-26.1.2-3.1.1-neoforge.jar"
+hash-format = "sha512"
+hash = "36b68befc04a2451983bdca08e14d9b02282d9d6e80ae3f6f311e8d9f9b3a57d9109a89b1712d9f680b9bdc837703ff73ab660a149257516ca1c08a12d308086"
+
+[update.modrinth]
+mod-id = "6iTJugQR"
+version = "Mgegjoj6"

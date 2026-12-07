@@ -1,0 +1,12 @@
+name = "particlerain-4.0.4+26.1-neoforge"
+filename = "particlerain-4.0.4+26.1-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/nrikgvxm/versions/NQcLgjMJ/particlerain-4.0.4%2B26.1-neoforge.jar"
+hash-format = "sha512"
+hash = "c951d0f1dac35d61957b4c23e36056d735de3ecebe81baef34276f2559801675a03feac51e24be089aa4b33857d5f7ba191cae22212d3beee390c539c3dde737"
+
+[update.modrinth]
+mod-id = "nrikgvxm"
+version = "NQcLgjMJ"

@@ -1,0 +1,12 @@
+name = "connector-3.0.0-beta.7+26.1.2-full"
+filename = "connector-3.0.0-beta.7+26.1.2-full.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u58R1TMW/versions/Fdq3p4uT/connector-3.0.0-beta.7%2B26.1.2-full.jar"
+hash-format = "sha512"
+hash = "cea58e0dcdf47f6ee5de331b7eb4c85cb9398a3398b1253ed4a5bdaa90f23cab717ab525f10b7a766c32e3e79a2ac57d4def230bbb2db0eabe12a43a0b16c5ae"
+
+[update.modrinth]
+mod-id = "u58R1TMW"
+version = "Fdq3p4uT"

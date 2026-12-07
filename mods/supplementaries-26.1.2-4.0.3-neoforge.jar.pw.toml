@@ -1,0 +1,12 @@
+name = "supplementaries-26.1.2-4.0.3-neoforge"
+filename = "supplementaries-26.1.2-4.0.3-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fFEIiSDQ/versions/Xu36tXcA/supplementaries-26.1.2-4.0.3-neoforge.jar"
+hash-format = "sha512"
+hash = "7ddb58c4311cac6c3abcf2f7c8bc4ffe114f9ba2ac01345c7b6db3cdeadbedd324604e524c4f6676b93f5edc3d64749a18f40119ac8fee36b04ebe778280a67d"
+
+[update.modrinth]
+mod-id = "fFEIiSDQ"
+version = "Xu36tXcA"

@@ -1,0 +1,12 @@
+name = "clientsort-neoforge-3.102.8+26.1.2"
+filename = "clientsort-neoforge-3.102.8+26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/K0AkAin6/versions/b9MDdbZk/clientsort-neoforge-3.102.8%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "c5c70b40ec2f3e00909b1758dc7a85aa2221c67dd53e9b289062db0a2f93e3ce40fe87c86c1fd22abf9aa4b3de0d5b9c7a3218768336bb5b2c02f9111989e160"
+
+[update.modrinth]
+mod-id = "K0AkAin6"
+version = "b9MDdbZk"

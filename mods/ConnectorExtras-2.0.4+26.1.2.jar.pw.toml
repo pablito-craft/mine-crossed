@@ -1,0 +1,12 @@
+name = "ConnectorExtras-2.0.4+26.1.2"
+filename = "ConnectorExtras-2.0.4+26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FYpiwiBR/versions/iHaZEnHy/ConnectorExtras-2.0.4%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "e110570f2e0072c6758cefefdb245098a1ab4938fc45370c68c6297fc4fc97f4c9d9bb0d80e67601158b760026b0213fa58bafe617be5b1ec521916b4c348516"
+
+[update.modrinth]
+mod-id = "FYpiwiBR"
+version = "iHaZEnHy"

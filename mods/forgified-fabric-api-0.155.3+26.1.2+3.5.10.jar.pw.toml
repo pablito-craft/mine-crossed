@@ -1,0 +1,12 @@
+name = "forgified-fabric-api-0.155.3+26.1.2+3.5.10"
+filename = "forgified-fabric-api-0.155.3+26.1.2+3.5.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Aqlf1Shp/versions/bqnuKGQ4/forgified-fabric-api-0.155.3%2B26.1.2%2B3.5.10.jar"
+hash-format = "sha512"
+hash = "e5f841be429bafc3cf504f99663bfee742bd44108ffd3d0776b31e783c73d9667e2b9012ef369c8011a478c53e31a85d4b1ebf280d91dc6045e89b1d5f03aafd"
+
+[update.modrinth]
+mod-id = "Aqlf1Shp"
+version = "bqnuKGQ4"
