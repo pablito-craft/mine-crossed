@@ -16,11 +16,11 @@ O XMCL reinicia durante a instalação. Se não houver Java 25, ele baixa o da M
 ## Instalação manual (uma vez só)
 
 1. Crie uma instância vazia com Minecraft **26.1.2**, NeoForge **26.1.2.130** e Java **25**.
-2. Baixe o [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest) e coloque na pasta da instância.
+2. Baixe o [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest) e o [packwiz-installer.jar](https://github.com/packwiz/packwiz-installer/releases/latest) e coloque os dois na pasta da instância.
 3. Nas configurações da instância, em inicialização, preencha o comando antes de iniciar:
 
    ```
-   java -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/pablito-craft/mine-crossed/main/pack.toml
+   java -jar packwiz-installer-bootstrap.jar --bootstrap-no-update https://raw.githubusercontent.com/pablito-craft/mine-crossed/main/pack.toml
    ```
 
    Se não houver Java no sistema, troque `java` pelo caminho completo do Java 25 instalado pelo XMCL.

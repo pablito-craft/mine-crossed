@@ -14,6 +14,7 @@ Add-Type -AssemblyName System.Net.Http
 $JavaMajor = 25
 $MojangVendor = 'net.minecraft.java'
 $BootstrapUrl = 'https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar'
+$InstallerUrl = 'https://github.com/packwiz/packwiz-installer/releases/latest/download/packwiz-installer.jar'
 $Utf8 = New-Object System.Text.UTF8Encoding($false)
 
 function Write-Step([string]$Message) { Write-Host "==> $Message" -ForegroundColor Cyan }
@@ -226,6 +227,7 @@ try {
 
     Write-Step 'Baixando o atualizador do modpack'
     (New-Object System.Net.WebClient).DownloadFile($BootstrapUrl, (Join-Path $instancePath 'packwiz-installer-bootstrap.jar'))
+    (New-Object System.Net.WebClient).DownloadFile($InstallerUrl, (Join-Path $instancePath 'packwiz-installer.jar'))
 }
 finally {
     # instance.json and setting.json are only safe to edit while XMCL is closed
@@ -236,11 +238,11 @@ finally {
     if ($agentWasDisabled) { Set-Property $setting 'agentControlEnabled' $false }
     Write-Json $settingFile $setting
 
-    if ($java -and $instancePath -and (Test-Path -LiteralPath (Join-Path $instancePath 'packwiz-installer-bootstrap.jar'))) {
+    if ($java -and $instancePath -and (Test-Path -LiteralPath (Join-Path $instancePath 'packwiz-installer.jar'))) {
         $instanceFile = Join-Path $instancePath 'instance.json'
         $instance = Read-Json $instanceFile
         Set-Property $instance 'java' $java
-        Set-Property $instance 'preExecuteCommand' "`"$java`" -jar packwiz-installer-bootstrap.jar $PackUrl"
+        Set-Property $instance 'preExecuteCommand' "`"$java`" -jar packwiz-installer-bootstrap.jar --bootstrap-no-update $PackUrl"
         Write-Json $instanceFile $instance
     }
     Start-Xmcl
