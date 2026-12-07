@@ -2,12 +2,12 @@ name = "Mine Crossed"
 author = "p4tit0z"
 description = "Simple modpack made to test the \"Crossed\" mod"
 pack-format = "packwiz:1.1.0"
-version = "1.0.1"
+version = "1.0.2"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "5b16d979227b18937b41ca7d0a19463a93449b047936120a0dd1f66b38bfeffb"
+hash = "eef07c8ea67ae65a99c073d8952424ce332d6a08bad6f82e447f8de4aa703052"
 
 [versions]
 minecraft = "26.1.2"
