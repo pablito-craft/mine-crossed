@@ -171,11 +171,14 @@ if (-not $XmclExe) {
 }
 
 Write-Step 'Lendo as versões do modpack'
-$packToml = (New-Object System.Net.WebClient).DownloadString($PackUrl)
+$web = New-Object System.Net.WebClient
+$web.Encoding = $Utf8
+$packToml = $web.DownloadString($PackUrl)
 $minecraft = [regex]::Match($packToml, '(?m)^minecraft\s*=\s*"([^"]+)"').Groups[1].Value
 $neoForge = [regex]::Match($packToml, '(?m)^neoforge\s*=\s*"([^"]+)"').Groups[1].Value
 if (-not $minecraft -or -not $neoForge) { throw "O arquivo $PackUrl não informa as versões." }
 Write-Host "Minecraft $minecraft, NeoForge $neoForge"
+$description = [regex]::Unescape([regex]::Match($packToml, '(?m)^description\s*=\s*"((?:[^"\\]|\\.)*)"').Groups[1].Value)
 
 $setting = Read-Setting
 $originalVendor = $setting.globalPreferredJavaVendor
@@ -228,6 +231,8 @@ try {
     Write-Step 'Baixando o atualizador do modpack'
     (New-Object System.Net.WebClient).DownloadFile($BootstrapUrl, (Join-Path $instancePath 'packwiz-installer-bootstrap.jar'))
     (New-Object System.Net.WebClient).DownloadFile($InstallerUrl, (Join-Path $instancePath 'packwiz-installer.jar'))
+    try { (New-Object System.Net.WebClient).DownloadFile(($PackUrl -replace '[^/]+$', 'icon.png'), (Join-Path $instancePath 'icon.png')) }
+    catch { Write-Warning 'Não consegui baixar o ícone do modpack.' }
 }
 finally {
     # instance.json and setting.json are only safe to edit while XMCL is closed
@@ -243,6 +248,10 @@ finally {
         $instance = Read-Json $instanceFile
         Set-Property $instance 'java' $java
         Set-Property $instance 'preExecuteCommand' "`"$java`" -jar packwiz-installer-bootstrap.jar --bootstrap-no-update $PackUrl"
+        if ($description) { Set-Property $instance 'description' $description }
+        $icon = Join-Path $instancePath 'icon.png'
+        # WebClient leaves an empty file behind when a download fails
+        if ((Test-Path -LiteralPath $icon) -and (Get-Item -LiteralPath $icon).Length) { Set-Property $instance 'icon' 'icon.png' }
         Write-Json $instanceFile $instance
     }
     Start-Xmcl
